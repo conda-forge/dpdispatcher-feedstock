@@ -1,13 +1,13 @@
 {% set name = "dpdispatcher" %}
-{% set version = "1.0.2" %}
+{% set version = "1.2.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 9f53de14603902cb26099aea24060149caf038c960ceb95cd8cbb5d009407f61
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: e7bee90bbe1eb5a4cbb31d198cb73bbb330b33d56235b3e55b08f54786d30359
 
 build:
   number: 0
